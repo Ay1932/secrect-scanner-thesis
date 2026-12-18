@@ -1,0 +1,34 @@
+{
+  "labels": [
+    {
+      "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+      "line": 362,
+      "category": "real_secret",
+      "note": "manually verified"
+    },
+    {
+      "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+      "line": 106,
+      "category": "placeholder",
+      "note": "manually verified"
+    },
+    {
+      "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+      "line": 38,
+      "category": "test_fixture",
+      "note": "manually verified"
+    },
+    {
+      "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+      "line": 131,
+      "category": "non_secret_high_entropy",
+      "note": "manually verified"
+    },
+    {
+      "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+      "line": 126,
+      "category": "not_a_candidate",
+      "note": "manually verified"
+    }
+  ]
+}
