@@ -1,0 +1,12 @@
+[
+  {
+    "file": "facebookresearch-pytorchvideo-2ac6ed3/README.md",
+    "line": 13,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "efdf********************************5901",
+    "entropy": 3.6,
+    "line_text": "token=efdf********************************5901\"",
+    "source": "gitleaks"
+  }
+]

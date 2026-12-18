@@ -1,0 +1,162 @@
+[
+  {
+    "file": "settings.yaml",
+    "line": 8,
+    "rule_id": "google_api_key",
+    "description": "Google API Key",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "google_api_key: \"AIzaSyD4kL9mN2pQ7rS0tU3vW6xY8zA1bC4dEfG\"",
+    "source": "baseline"
+  },
+  {
+    "file": "settings.yaml",
+    "line": 8,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "google_api_key: \"AIzaSyD4kL9mN2pQ7rS0tU3vW6xY8zA1bC4dEfG\"",
+    "source": "baseline"
+  },
+  {
+    "file": "settings.yaml",
+    "line": 9,
+    "rule_id": "google_oauth_id",
+    "description": "Google OAuth Client ID",
+    "matched_value_redacted": "2948****************************************************************.com",
+    "entropy": 4.83,
+    "line_text": "google_oauth_client_id: \"294857103821-a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6.apps.googleusercontent.com\"",
+    "source": "baseline"
+  },
+  {
+    "file": "settings.yaml",
+    "line": 9,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'google_oauth_client_id'",
+    "matched_value_redacted": "2948****************************************************************.com",
+    "entropy": 4.83,
+    "line_text": "google_oauth_client_id: \"294857103821-a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6.apps.googleusercontent.com\"",
+    "source": "baseline"
+  },
+  {
+    "file": "config.py",
+    "line": 5,
+    "rule_id": "aws_access_key_id",
+    "description": "AWS Access Key ID",
+    "matched_value_redacted": "AKIA************BWLK",
+    "entropy": 3.98,
+    "line_text": "AWS_ACCESS_KEY_ID = \"AKIAZP7K2M9QXR4TBWLK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "config.py",
+    "line": 6,
+    "rule_id": "aws_secret_key_assignment",
+    "description": "AWS Secret Access Key (assignment context)",
+    "matched_value_redacted": "ODjf********************************6PwK",
+    "entropy": 4.67,
+    "line_text": "AWS_SECRET_ACCESS_KEY = \"ODjfcRNL2EDLbdDZ1c5jAU2rjTbrNLwMtshF6PwK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "config.py",
+    "line": 6,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "ODjf********************************6PwK",
+    "entropy": 4.67,
+    "line_text": "AWS_SECRET_ACCESS_KEY = \"ODjfcRNL2EDLbdDZ1c5jAU2rjTbrNLwMtshF6PwK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "config.py",
+    "line": 7,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "Xk9m**********nQ7w",
+    "entropy": 4.17,
+    "line_text": "DATABASE_PASSWORD = \"Xk9mP2vL8qRzT3nQ7w\"",
+    "source": "baseline"
+  },
+  {
+    "file": "src/auth.py",
+    "line": 5,
+    "rule_id": "private_key_block",
+    "description": "Asymmetric Private Key Header",
+    "matched_value_redacted": "----***********************----",
+    "entropy": 3.38,
+    "line_text": "SIGNING_KEY = \"\"\"-----BEGIN RSA PRIVATE KEY-----",
+    "source": "baseline"
+  },
+  {
+    "file": "src/auth.py",
+    "line": 15,
+    "rule_id": "github_token",
+    "description": "GitHub Personal Access / App Token",
+    "matched_value_redacted": "ghp_********************************gH2j",
+    "entropy": 5.22,
+    "line_text": "# debug: curl -H \"Authorization: token ghp_9fK2mNq7RxL4vP8wZ3sT6yU1cA5bD0eFgH2j\" ...",
+    "source": "baseline"
+  },
+  {
+    "file": "src/auth.py",
+    "line": 20,
+    "rule_id": "slack_token",
+    "description": "Slack Token",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "webhook_token = \"xoxb-847291056432-9284710563847-Kx8mQ2vNpR4sT7wY1zA3bC5d\"",
+    "source": "baseline"
+  },
+  {
+    "file": "src/auth.py",
+    "line": 20,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "webhook_token = \"xoxb-847291056432-9284710563847-Kx8mQ2vNpR4sT7wY1zA3bC5d\"",
+    "source": "baseline"
+  },
+  {
+    "file": "tests/test_auth.py",
+    "line": 9,
+    "rule_id": "openai_key",
+    "description": "OpenAI API Key",
+    "matched_value_redacted": "sk-p***************************************************************0hJ3",
+    "entropy": 5.58,
+    "line_text": "TEST_OPENAI_KEY = \"sk-proj-Hq3mR8vNpL2wXz5tC9jK4bF7gY1aD6eU0iO3sQ8rT5vW2xY9zA1bC4dE7fG0hJ3\"",
+    "source": "baseline"
+  },
+  {
+    "file": "tests/test_auth.py",
+    "line": 9,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'TEST_OPENAI_KEY'",
+    "matched_value_redacted": "sk-p***************************************************************0hJ3",
+    "entropy": 5.58,
+    "line_text": "TEST_OPENAI_KEY = \"sk-proj-Hq3mR8vNpL2wXz5tC9jK4bF7gY1aD6eU0iO3sQ8rT5vW2xY9zA1bC4dE7fG0hJ3\"",
+    "source": "baseline"
+  },
+  {
+    "file": "tests/test_auth.py",
+    "line": 10,
+    "rule_id": "stripe_key",
+    "description": "Stripe API Key",
+    "matched_value_redacted": "****",
+    "entropy": 1.5,
+    "line_text": "TEST_STRIPE_KEY = \"sk_test_51ABCtestfixtureNotARealStripeKeyForUnitTestsOnly99\"",
+    "source": "baseline"
+  },
+  {
+    "file": "tests/test_auth.py",
+    "line": 10,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'TEST_STRIPE_KEY'",
+    "matched_value_redacted": "sk_t***************************************************ly99",
+    "entropy": 4.47,
+    "line_text": "TEST_STRIPE_KEY = \"sk_test_51ABCtestfixtureNotARealStripeKeyForUnitTestsOnly99\"",
+    "source": "baseline"
+  }
+]

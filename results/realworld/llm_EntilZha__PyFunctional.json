@@ -1,0 +1,17 @@
+[
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 28,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac****************************************************************.whl",
+    "entropy": 4.46,
+    "line_text": "{file = \"blac****************************************************************.whl\", hash = \"sha256:a920b569dc6b3472513ba6ddea21f440d4b4c699494d2e972a1753cdc25df7b0\"},",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 1.0,
+    "rationale": "The value is part of a wheel filename with a high-entropy hash, not a credential or secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "file": "repo_alpha/config.py",
+    "line": 5,
+    "rule_id": "aws_access_key_id",
+    "description": "AWS Access Key ID",
+    "matched_value_redacted": "AKIA************BWLK",
+    "entropy": 3.98,
+    "line_text": "AWS_ACCESS_KEY_ID = \"AKIA************BWLK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 6,
+    "rule_id": "aws_secret_key_assignment",
+    "description": "AWS Secret Access Key (assignment context)",
+    "matched_value_redacted": "ODjf********************************6PwK",
+    "entropy": 4.67,
+    "line_text": "AWS_SECRET_ACCESS_KEY = \"ODjf********************************6PwK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 6,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "ODjf********************************6PwK",
+    "entropy": 4.67,
+    "line_text": "AWS_SECRET_ACCESS_KEY = \"ODjf********************************6PwK\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 7,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "Xk9m**********nQ7w",
+    "entropy": 4.17,
+    "line_text": "DATABASE_PASSWORD = \"Xk9m**********nQ7w\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 8,
+    "rule_id": "google_api_key",
+    "description": "Google API Key",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "google_api_key: \"AIza*******************************dEfG\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 8,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "google_api_key: \"AIza*******************************dEfG\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 9,
+    "rule_id": "google_oauth_id",
+    "description": "Google OAuth Client ID",
+    "matched_value_redacted": "2948****************************************************************.com",
+    "entropy": 4.83,
+    "line_text": "google_oauth_client_id: \"2948****************************************************************.com\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 9,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'google_oauth_client_id'",
+    "matched_value_redacted": "2948****************************************************************.com",
+    "entropy": 4.83,
+    "line_text": "google_oauth_client_id: \"2948****************************************************************.com\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 5,
+    "rule_id": "private_key_block",
+    "description": "Asymmetric Private Key Header",
+    "matched_value_redacted": "----***********************----",
+    "entropy": 3.38,
+    "line_text": "SIGNING_KEY = \"\"\"----***********************----",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 15,
+    "rule_id": "github_token",
+    "description": "GitHub Personal Access / App Token",
+    "matched_value_redacted": "ghp_********************************gH2j",
+    "entropy": 5.22,
+    "line_text": "# debug: curl -H \"Authorization: token ghp_********************************gH2j\" ...",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 20,
+    "rule_id": "slack_token",
+    "description": "Slack Token",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "webhook_token = \"xoxb************************************************bC5d\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 20,
+    "rule_id": "generic_secret_assignment",
+    "description": "Generic secret-like assignment (name + quoted value)",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "webhook_token = \"xoxb************************************************bC5d\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 9,
+    "rule_id": "openai_key",
+    "description": "OpenAI API Key",
+    "matched_value_redacted": "sk-p***************************************************************0hJ3",
+    "entropy": 5.58,
+    "line_text": "TEST_OPENAI_KEY = \"sk-p***************************************************************0hJ3\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 9,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'TEST_OPENAI_KEY'",
+    "matched_value_redacted": "sk-p***************************************************************0hJ3",
+    "entropy": 5.58,
+    "line_text": "TEST_OPENAI_KEY = \"sk-p***************************************************************0hJ3\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 10,
+    "rule_id": "stripe_key",
+    "description": "Stripe API Key",
+    "matched_value_redacted": "****",
+    "entropy": 1.5,
+    "line_text": "TEST_STRIPE_KEY = \"sk_****_51ABC****fixtureNotARealStripeKeyForUnitTestsOnly99\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 10,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'TEST_STRIPE_KEY'",
+    "matched_value_redacted": "sk_t***************************************************ly99",
+    "entropy": 4.47,
+    "line_text": "TEST_STRIPE_KEY = \"sk_t***************************************************ly99\"",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_beta/src/index.js",
+    "line": 2,
+    "rule_id": "stripe_key",
+    "description": "Stripe API Key",
+    "matched_value_redacted": "****",
+    "entropy": 2.0,
+    "line_text": "const stripeKey = \"sk_****_51NqXjKLm2pQrTuVwYz3AbC4dEfGhIjKlMnO\";",
+    "source": "baseline"
+  },
+  {
+    "file": "repo_beta/src/index.js",
+    "line": 2,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'stripeKey'",
+    "matched_value_redacted": "sk_l************************************lMnO",
+    "entropy": 5.28,
+    "line_text": "const stripeKey = \"sk_l************************************lMnO\";",
+    "source": "baseline"
+  }
+]

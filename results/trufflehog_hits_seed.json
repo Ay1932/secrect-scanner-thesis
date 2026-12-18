@@ -1,0 +1,62 @@
+[
+  {
+    "file": "repo_beta/.env.production",
+    "line": 11,
+    "rule_id": "Postgres",
+    "description": "Postgres",
+    "matched_value_redacted": "post******************************************5432",
+    "entropy": 4.8,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "repo_beta/src/index.js",
+    "line": 2,
+    "rule_id": "Stripe",
+    "description": "Stripe",
+    "matched_value_redacted": "sk_l************************************lMnO",
+    "entropy": 5.28,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 20,
+    "rule_id": "Slack",
+    "description": "Slack",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 15,
+    "rule_id": "Github",
+    "description": "Github",
+    "matched_value_redacted": "ghp_********************************gH2j",
+    "entropy": 5.22,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 8,
+    "rule_id": "GoogleGeminiAPIKey",
+    "description": "GoogleGeminiAPIKey",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 5,
+    "rule_id": "AWS",
+    "description": "AWS",
+    "matched_value_redacted": "AKIA************BWLK",
+    "entropy": 3.98,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

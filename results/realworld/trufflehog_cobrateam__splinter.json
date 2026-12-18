@@ -1,0 +1,22 @@
+[
+  {
+    "file": "cobrateam-splinter-8615391/docs/drivers/remote.rst",
+    "line": 79,
+    "rule_id": "URI",
+    "description": "URI",
+    "matched_value_redacted": "http******************************************************************m:80",
+    "entropy": 4.76,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "cobrateam-splinter-8615391/docs/browser.rst",
+    "line": 71,
+    "rule_id": "URI",
+    "description": "URI",
+    "matched_value_redacted": "http*******************************info",
+    "entropy": 4.21,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "src/index.js",
+    "line": 2,
+    "rule_id": "stripe_key",
+    "description": "Stripe API Key",
+    "matched_value_redacted": "****",
+    "entropy": 2.0,
+    "line_text": "const stripeKey = \"sk_live_51NqXjKLm2pQrTuVwYz3AbC4dEfGhIjKlMnO\";",
+    "source": "baseline"
+  },
+  {
+    "file": "src/index.js",
+    "line": 2,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'stripeKey'",
+    "matched_value_redacted": "sk_l************************************lMnO",
+    "entropy": 5.28,
+    "line_text": "const stripeKey = \"sk_live_51NqXjKLm2pQrTuVwYz3AbC4dEfGhIjKlMnO\";",
+    "source": "baseline"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "behave-behave-06ba856/tests/functional/test_active_tags.py",
+    "line": 292,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'active_tag'",
+    "matched_value_redacted": "acti******************ALUE",
+    "entropy": 4.39,
+    "line_text": "active_tag = \"acti******************ALUE\"",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a formatted tag string used in testing, not a real credential.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  },
+  {
+    "file": "behave-behave-06ba856/tests/unit/test_tag_matcher.py",
+    "line": 165,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'active_tag'",
+    "matched_value_redacted": "acti******************ALUE",
+    "entropy": 4.39,
+    "line_text": "active_tag = \"acti******************ALUE\"",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a test string with a high-entropy format, not a real credential.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  }
+]

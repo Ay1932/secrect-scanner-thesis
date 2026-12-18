@@ -1,0 +1,22 @@
+[
+  {
+    "file": "swar-nba_api-e077ba5/docs/nba_api/debug.md",
+    "line": 23,
+    "rule_id": "URI",
+    "description": "URI",
+    "matched_value_redacted": "http*******************************8080",
+    "entropy": 4.2,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "swar-nba_api-e077ba5/tests/unit/http/test_error_behavior.py",
+    "line": 84,
+    "rule_id": "URI",
+    "description": "URI",
+    "matched_value_redacted": "http***********************************3128",
+    "entropy": 4.22,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

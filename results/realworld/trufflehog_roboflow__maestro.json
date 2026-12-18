@@ -1,0 +1,22 @@
+[
+  {
+    "file": "roboflow-maestro-9460df3/cookbooks/maestro_qwen2_5_vl_object_detection.ipynb",
+    "line": 640,
+    "rule_id": "Yelp",
+    "description": "Yelp",
+    "matched_value_redacted": "w6xB************************************************************************************************************************oFq6",
+    "entropy": 5.48,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "roboflow-maestro-9460df3/cookbooks/maestro_qwen2_5_vl_object_detection.ipynb",
+    "line": 602,
+    "rule_id": "Box",
+    "description": "Box",
+    "matched_value_redacted": "nFY3************************i800",
+    "entropy": 4.64,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/docker/conductor_with_app/config/bootstrap.yaml",
+    "line": 36,
+    "rule_id": "JDBC",
+    "description": "JDBC",
+    "matched_value_redacted": "jdbc***********************************************************************************************************************************************************************true",
+    "entropy": 4.97,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

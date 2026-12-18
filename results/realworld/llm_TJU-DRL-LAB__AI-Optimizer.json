@@ -1,0 +1,62 @@
+[
+  {
+    "file": "TJU-DRL-LAB-AI-Optimizer-4a4e74e/multiagent-rl/easy-marl/envs/continuous_mpe/multiagent/environment.py",
+    "line": 215,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'alphabet'",
+    "matched_value_redacted": "ABCD******************WXYZ",
+    "entropy": 4.7,
+    "line_text": "alphabet = 'ABCD******************WXYZ'",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a high-entropy string used as a placeholder for an alphabet, not a real secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  },
+  {
+    "file": "TJU-DRL-LAB-AI-Optimizer-4a4e74e/offline-rl-algorithms/E2O/E2O-online.py",
+    "line": 23,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file_name'",
+    "matched_value_redacted": "E2O-********************************-v2_",
+    "entropy": 4.37,
+    "line_text": "file_name = 'E2O-********************************-v2_' + str(args.seed)",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The string appears to be a file name with high entropy, not a credential or secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  },
+  {
+    "file": "TJU-DRL-LAB-AI-Optimizer-4a4e74e/offline-rl-algorithms/E2O/README.md",
+    "line": 31,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'src'",
+    "matched_value_redacted": "./im*******************.PNG",
+    "entropy": 4.31,
+    "line_text": "<p align=\"center\"><img align=\"center\" src=\"./im*******************.PNG\"/></p>",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a file path to an image, not a credential, and the high entropy is likely due to the file name pattern.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  },
+  {
+    "file": "TJU-DRL-LAB-AI-Optimizer-4a4e74e/offline-rl-algorithms/E2O/d3rlpy_new/d3rlpy/dataset.py",
+    "line": 738,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'origin'",
+    "matched_value_redacted": "/hom***************************************************************************************************************************************u.so",
+    "entropy": 4.84,
+    "line_text": "__spec__ = None  # (!) real value is \"ModuleSpec(name='d3rlpy.dataset', loader=<_frozen_importlib_external.ExtensionFileLoader object at 0x7fd974569b90>, origin='/hom**********************************",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a file path with high entropy, not a credential or secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  }
+]

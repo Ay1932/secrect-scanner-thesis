@@ -1,0 +1,102 @@
+[
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/docker/conductor_with_app/conductor/docker-compose.yaml",
+    "line": 101,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "xfnG************************JrD6",
+    "entropy": 4.62,
+    "line_text": "MINIO_ROOT_PASSWORD: xfnG************************JrD6",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/docker/conductor_with_app/config/bootstrap.yaml",
+    "line": 99,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "8V51********tv8C",
+    "entropy": 3.88,
+    "line_text": "accessKey: 8V51********tv8C",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/docker/conductor_with_app/config/bootstrap.yaml",
+    "line": 100,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "xfnG************************JrD6",
+    "entropy": 4.62,
+    "line_text": "secretKey: xfnG************************JrD6",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 15,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 30,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 45,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 60,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 75,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 90,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  },
+  {
+    "file": "om-ai-lab-OmAgent-3073b63/examples/sc_cot/generate_eval_scripts.py",
+    "line": 105,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-4*******************************************E295",
+    "entropy": 4.87,
+    "line_text": "custom_openai_key': 'sk-4*******************************************E295'",
+    "source": "gitleaks"
+  }
+]

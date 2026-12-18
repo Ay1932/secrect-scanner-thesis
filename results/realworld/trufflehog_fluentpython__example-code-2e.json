@@ -1,0 +1,62 @@
+[
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 722,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 723,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 722,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 722,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 722,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  },
+  {
+    "file": "fluentpython-example-code-2e-cf3161c/links/FPY.LI.htaccess",
+    "line": 722,
+    "rule_id": "GitHubOauth2",
+    "description": "GitHubOauth2",
+    "matched_value_redacted": "da55************8839",
+    "entropy": 3.31,
+    "line_text": "",
+    "source": "trufflehog"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "swar-nba_api-e077ba5/tests/unit/http/test_legacy_debug_usage.py",
+    "line": 242,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'target'",
+    "matched_value_redacted": "nba_*********************************RAGE",
+    "entropy": 4.41,
+    "line_text": "target=\"nba_*********************************RAGE\", name=True, raising=False",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a high-entropy string used as a placeholder or mock value in test code, not a real secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  },
+  {
+    "file": "swar-nba_api-e077ba5/tests/unit/http/test_legacy_debug_usage.py",
+    "line": 259,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'target'",
+    "matched_value_redacted": "nba_*********************************RAGE",
+    "entropy": 4.41,
+    "line_text": "target=\"nba_*********************************RAGE\", name=True, raising=False",
+    "source": "baseline",
+    "category": "non_secret_high_entropy",
+    "confidence": 0.95,
+    "rationale": "The value appears to be a high-entropy string used as a placeholder or mock data in test code, not a real secret.",
+    "backend": "ollama",
+    "model": "qwen3:8b"
+  }
+]

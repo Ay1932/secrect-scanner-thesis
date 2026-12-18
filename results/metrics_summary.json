@@ -1,0 +1,135 @@
+{
+  "ground_truth_size": 20,
+  "detectors": {
+    "baseline": {
+      "tp": 9,
+      "fp": 2,
+      "fn": 2,
+      "tn": 7,
+      "unverified": 0,
+      "precision": 0.8182,
+      "recall": 0.8182,
+      "f1": 0.8182,
+      "precision_ci95": {
+        "lo": 0.523,
+        "hi": 0.9486,
+        "n": 11
+      },
+      "recall_ci95": {
+        "lo": 0.523,
+        "hi": 0.9486,
+        "n": 11
+      }
+    },
+    "llm_augmented": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 3,
+      "tn": 9,
+      "unverified": 0,
+      "precision": 1.0,
+      "recall": 0.7273,
+      "f1": 0.8421,
+      "precision_ci95": {
+        "lo": 0.6756,
+        "hi": 1.0,
+        "n": 8
+      },
+      "recall_ci95": {
+        "lo": 0.4343,
+        "hi": 0.9025,
+        "n": 11
+      }
+    },
+    "gitleaks": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 4,
+      "tn": 7,
+      "unverified": 0,
+      "precision": 0.7778,
+      "recall": 0.6364,
+      "f1": 0.7,
+      "precision_ci95": {
+        "lo": 0.4526,
+        "hi": 0.9368,
+        "n": 9
+      },
+      "recall_ci95": {
+        "lo": 0.3538,
+        "hi": 0.8483,
+        "n": 11
+      }
+    },
+    "trufflehog": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 5,
+      "tn": 9,
+      "unverified": 0,
+      "precision": 1.0,
+      "recall": 0.5455,
+      "f1": 0.7059,
+      "precision_ci95": {
+        "lo": 0.6097,
+        "hi": 1.0,
+        "n": 6
+      },
+      "recall_ci95": {
+        "lo": 0.2801,
+        "hi": 0.7873,
+        "n": 11
+      }
+    }
+  },
+  "pairwise_mcnemar": {
+    "baseline_vs_llm_augmented": {
+      "b": 1,
+      "c": 2,
+      "chi2_statistic": 0.0,
+      "chi2_p_value": 1.0,
+      "exact_p_value": 1.0,
+      "note": "b+c=3 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    },
+    "baseline_vs_gitleaks": {
+      "b": 2,
+      "c": 0,
+      "chi2_statistic": 0.5,
+      "chi2_p_value": 0.4795,
+      "exact_p_value": 0.5,
+      "note": "b+c=2 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    },
+    "baseline_vs_trufflehog": {
+      "b": 4,
+      "c": 3,
+      "chi2_statistic": 0.0,
+      "chi2_p_value": 1.0,
+      "exact_p_value": 1.0,
+      "note": "b+c=7 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    },
+    "llm_augmented_vs_gitleaks": {
+      "b": 4,
+      "c": 1,
+      "chi2_statistic": 0.8,
+      "chi2_p_value": 0.3711,
+      "exact_p_value": 0.375,
+      "note": "b+c=5 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    },
+    "llm_augmented_vs_trufflehog": {
+      "b": 3,
+      "c": 1,
+      "chi2_statistic": 0.25,
+      "chi2_p_value": 0.6171,
+      "exact_p_value": 0.625,
+      "note": "b+c=4 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    },
+    "gitleaks_vs_trufflehog": {
+      "b": 3,
+      "c": 4,
+      "chi2_statistic": 0.0,
+      "chi2_p_value": 1.0,
+      "exact_p_value": 1.0,
+      "note": "b+c=7 is well under the usual minimum of 25 for the chi-square approximation to be reliable -- exact_p_value (exact two-sided binomial test) is the one to trust here, not p_value."
+    }
+  }
+}

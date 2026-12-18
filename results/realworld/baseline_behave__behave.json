@@ -1,0 +1,22 @@
+[
+  {
+    "file": "behave-behave-06ba856/tests/functional/test_active_tags.py",
+    "line": 292,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'active_tag'",
+    "matched_value_redacted": "acti******************ALUE",
+    "entropy": 4.39,
+    "line_text": "active_tag = \"acti******************ALUE\"",
+    "source": "baseline"
+  },
+  {
+    "file": "behave-behave-06ba856/tests/unit/test_tag_matcher.py",
+    "line": 165,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'active_tag'",
+    "matched_value_redacted": "acti******************ALUE",
+    "entropy": 4.39,
+    "line_text": "active_tag = \"acti******************ALUE\"",
+    "source": "baseline"
+  }
+]

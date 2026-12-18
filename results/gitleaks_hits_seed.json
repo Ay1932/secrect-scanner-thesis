@@ -1,0 +1,102 @@
+[
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 9,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "sk-p***************************************************************0hJ3",
+    "entropy": 5.58,
+    "line_text": "TEST_OPENAI_KEY = \"sk-p***************************************************************0hJ3\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/tests/test_auth.py",
+    "line": 10,
+    "rule_id": "stripe-access-token",
+    "description": "Found a Stripe Access Token, posing a risk to payment processing services and sensitive financial data.",
+    "matched_value_redacted": "sk_t***************************************************ly99",
+    "entropy": 4.47,
+    "line_text": "sk_t***************************************************ly99\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/settings.yaml",
+    "line": 8,
+    "rule_id": "gcp-api-key",
+    "description": "Uncovered a GCP API key, which could lead to unauthorized access to Google Cloud services and data breaches.",
+    "matched_value_redacted": "AIza*******************************dEfG",
+    "entropy": 5.08,
+    "line_text": "AIza*******************************dEfG\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_beta/src/index.js",
+    "line": 2,
+    "rule_id": "stripe-access-token",
+    "description": "Found a Stripe Access Token, posing a risk to payment processing services and sensitive financial data.",
+    "matched_value_redacted": "sk_l************************************lMnO",
+    "entropy": 5.28,
+    "line_text": "sk_l************************************lMnO\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 20,
+    "rule_id": "slack-bot-token",
+    "description": "Identified a Slack Bot token, which may compromise bot integrations and communication channel security.",
+    "matched_value_redacted": "xoxb************************************************bC5d",
+    "entropy": 4.6,
+    "line_text": "xoxb************************************************bC5d",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 15,
+    "rule_id": "curl-auth-header",
+    "description": "Discovered a potential authorization token provided in a curl command header, which could compromise the curl accessed resource.",
+    "matched_value_redacted": "ghp_********************************gH2j",
+    "entropy": 5.22,
+    "line_text": "curl -H \"Authorization: token ghp_********************************gH2j\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 15,
+    "rule_id": "github-pat",
+    "description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+    "matched_value_redacted": "ghp_********************************gH2j",
+    "entropy": 5.22,
+    "line_text": "ghp_********************************gH2j",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/src/auth.py",
+    "line": 5,
+    "rule_id": "private-key",
+    "description": "Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+    "matched_value_redacted": "----********************************************************************************************************************************************************************************************************************************************************----",
+    "entropy": 5.39,
+    "line_text": "----****************************************************************************************************************************************************************************************************",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 6,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "ODjf********************************6PwK",
+    "entropy": 4.67,
+    "line_text": "AWS_SECRET_ACCESS_KEY = \"ODjf********************************6PwK\"",
+    "source": "gitleaks"
+  },
+  {
+    "file": "repo_alpha/config.py",
+    "line": 7,
+    "rule_id": "generic-api-key",
+    "description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "matched_value_redacted": "Xk9m**********nQ7w",
+    "entropy": 4.17,
+    "line_text": "DATABASE_PASSWORD = \"Xk9m**********nQ7w\"",
+    "source": "gitleaks"
+  }
+]

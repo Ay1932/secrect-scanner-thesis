@@ -1,0 +1,932 @@
+[
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 28,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac****************************************************************.whl",
+    "entropy": 4.46,
+    "line_text": "{file = \"blac****************************************************************.whl\", hash = \"sha256:a920b569dc6b3472513ba6ddea21f440d4b4c699494d2e972a1753cdc25df7b0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 32,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac****************************************************************.whl",
+    "entropy": 4.41,
+    "line_text": "{file = \"blac****************************************************************.whl\", hash = \"sha256:9c4352800f14be5b4864016882cdba10755bd50805c95f728011bcb47a4afd59\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 36,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac****************************************************************.whl",
+    "entropy": 4.43,
+    "line_text": "{file = \"blac****************************************************************.whl\", hash = \"sha256:6d1bd9c210f8b109b1762ec9fd36592fdd528485aadb3f5849b2740ef17e674e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 38,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac**************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"blac**************************************.whl\", hash = \"sha256:1fa88a0f74e50e4487477bc0bb900c6781dbddfdfa32691e780bf854c3b4a47f\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 39,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac*************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"blac*************************************.whl\", hash = \"sha256:a4d6a9668e45ad99d2f8ec70d5c8c04ef4f32f648ef39048d010b0689832ec6d\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 40,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac**************************************************************.whl",
+    "entropy": 4.46,
+    "line_text": "{file = \"blac**************************************************************.whl\", hash = \"sha256:b18fb2ae6c4bb63eebe5be6bd869ba2f14fd0259bda7d18a46b764d8fb86298a\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 42,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac**************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"blac**************************************.whl\", hash = \"sha256:3e1b38b3135fd4c025c28c55ddfc236b05af657828a8a6abe5deec419a0b7055\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 43,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac*************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"blac*************************************.whl\", hash = \"sha256:4f0031eaa7b921db76decd73636ef3a12c942ed367d8c3841a0739412b260a54\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 44,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "blac**************************************************************.whl",
+    "entropy": 4.52,
+    "line_text": "{file = \"blac**************************************************************.whl\", hash = \"sha256:97e56155c6b737854e60a9ab1c598ff2533d57e7506d97af5481141671abf3ea\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 101,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.45,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:8580b827d4746d47294c0e0b92854c85a92c2227927433998f0d3320ae8a71b6\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 102,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove****************************************.whl",
+    "entropy": 4.34,
+    "line_text": "{file = \"cove****************************************.whl\", hash = \"sha256:718187eeb9849fc6cc23e0d9b092bc2348821c5e1a901c9f8975df0bc785bfd4\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 103,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************************************.whl",
+    "entropy": 4.59,
+    "line_text": "{file = \"cove*******************************************************************.whl\", hash = \"sha256:767b35c3a246bcb55b8044fd3a43b8cd553dd1f9f2c1eeb87a302b1f8daa0524\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 104,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove************************************************************************************************.whl",
+    "entropy": 4.57,
+    "line_text": "{file = \"cove************************************************************************************************.whl\", hash = \"sha256:ae7f19afe0cce50039e2c782bff379c7e347cba335429678450b8fe81c4ef96d\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 105,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************************************************************************.whl",
+    "entropy": 4.54,
+    "line_text": "{file = \"cove********************************************************************************************************.whl\", hash = \"sha256:ba3a8aaed13770e970b3df46980cb068d1c24af1a1968b7818b69af8c4347",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 106,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"cove********************************************.whl\", hash = \"sha256:ee866acc0861caebb4f2ab79f0b94dbfbdbfadc19f82e6e9c93930f74e11d7a0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 107,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.56,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:506edb1dd49e13a2d4cac6a5173317b82a23c9d6e8df63efb4f0380de0fbccbc\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 108,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************.whl",
+    "entropy": 4.55,
+    "line_text": "{file = \"cove*******************************************.whl\", hash = \"sha256:fd6545d97c98a192c5ac995d21c894b581f1fd14cf389be90724d21808b657e2\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 110,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************.whl",
+    "entropy": 4.42,
+    "line_text": "{file = \"cove********************************.whl\", hash = \"sha256:18d90523ce7553dd0b7e23cbb28865db23cddfd683a38fb224115f7826de78d0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 111,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.41,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:cbbe5e739d45a52f3200a771c6d2c7acf89eb2524890a4a3aa1a7fa0695d2a47\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 113,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************************************.whl",
+    "entropy": 4.55,
+    "line_text": "{file = \"cove*******************************************************************.whl\", hash = \"sha256:451f433ad901b3bb00184d83fd83d135fb682d780b38af7944c9faeecb1e0bfe\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 114,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove************************************************************************************************.whl",
+    "entropy": 4.54,
+    "line_text": "{file = \"cove************************************************************************************************.whl\", hash = \"sha256:fcc66e222cf4c719fe7722a403888b1f5e1682d1679bd780e2b26c18bb648cdc\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 115,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************************************************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"cove********************************************************************************************************.whl\", hash = \"sha256:b3ec74cfef2d985e145baae90d9b1b32f85e1741b04cd967aaf9cfa84c133",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 116,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************.whl",
+    "entropy": 4.41,
+    "line_text": "{file = \"cove********************************************.whl\", hash = \"sha256:abbbd8093c5229c72d4c2926afaee0e6e3140de69d5dcd918b2921f2f0c8baba\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 117,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.45,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:35eb581efdacf7b7422af677b92170da4ef34500467381e805944a3201df2079\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 118,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************.whl",
+    "entropy": 4.45,
+    "line_text": "{file = \"cove*******************************************.whl\", hash = \"sha256:8249b1c7334be8f8c3abcaaa996e1e4927b0e5a23b65f5bf6cfe3180d8ca7840\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 120,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************.whl",
+    "entropy": 4.32,
+    "line_text": "{file = \"cove********************************.whl\", hash = \"sha256:18c7320695c949de11a351742ee001849912fd57e62a706d83dfc1581897fa2e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 121,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:b51bfc348925e92a9bd9b2e48dad13431b57011fd1038f08316e6bf1df107d10\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 122,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove****************************************.whl",
+    "entropy": 4.4,
+    "line_text": "{file = \"cove****************************************.whl\", hash = \"sha256:d6cdecaedea1ea9e033d8adf6a0ab11107b49571bbb9737175444cea6eb72328\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 123,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************************************.whl",
+    "entropy": 4.57,
+    "line_text": "{file = \"cove*******************************************************************.whl\", hash = \"sha256:3b2eccb883368f9e972e216c7b4c7c06cabda925b5f06dde0650281cb7666a30\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 124,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove************************************************************************************************.whl",
+    "entropy": 4.55,
+    "line_text": "{file = \"cove************************************************************************************************.whl\", hash = \"sha256:6c00cdc8fa4e50e1cc1f941a7f2e3e0f26cb2a1233c9696f26963ff58445bac7\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 125,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************************************************************************.whl",
+    "entropy": 4.52,
+    "line_text": "{file = \"cove********************************************************************************************************.whl\", hash = \"sha256:b9a4a8dd3dcf4cbd3165737358e4d7dfbd9d59902ad11e3b15eebb6393b04",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 126,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"cove********************************************.whl\", hash = \"sha256:062b0a75d9261e2f9c6d071753f7eef0fc9caf3a2c82d36d76667ba7b6470003\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 127,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.56,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:ebe7c9e67a2d15fa97b77ea6571ce5e1e1f6b0db71d1d5e96f8d2bf134303c1d\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 128,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*******************************************.whl",
+    "entropy": 4.55,
+    "line_text": "{file = \"cove*******************************************.whl\", hash = \"sha256:c0a120238dd71c68484f02562f6d446d736adcc6ca0993712289b102705a9a3a\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 130,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove********************************.whl",
+    "entropy": 4.42,
+    "line_text": "{file = \"cove********************************.whl\", hash = \"sha256:d25b937a5d9ffa857d41be042b4238dd61db888533b53bc76dc082cb5a15e914\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 131,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove***************************************.whl",
+    "entropy": 4.44,
+    "line_text": "{file = \"cove***************************************.whl\", hash = \"sha256:28ca2098939eabab044ad68850aac8f8db6bf0b29bc7f2887d05889b17346454\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 132,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove**************************************.whl",
+    "entropy": 4.41,
+    "line_text": "{file = \"cove**************************************.whl\", hash = \"sha256:280459f0a03cecbe8800786cdc23067a8fc64c0bd51dc614008d9c36e1659d7e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 133,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************************************.whl",
+    "entropy": 4.62,
+    "line_text": "{file = \"cove*****************************************************************.whl\", hash = \"sha256:6c0cdedd3500e0511eac1517bf560149764b7d8e65cb800d8bf1c63ebf39edd2\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 134,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove**********************************************************************************************.whl",
+    "entropy": 4.54,
+    "line_text": "{file = \"cove**********************************************************************************************.whl\", hash = \"sha256:9a9babb9466fe1da12417a4aed923e90124a534736de6201794a3aea9d98484e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 135,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************************************************************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"cove******************************************************************************************************.whl\", hash = \"sha256:dec9de46a33cf2dd87a5254af095a409ea3bf952d85ad339751e7de6d962cde",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 136,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************************.whl",
+    "entropy": 4.53,
+    "line_text": "{file = \"cove******************************************.whl\", hash = \"sha256:16bae383a9cc5abab9bb05c10a3e5a52e0a788325dc9ba8499e821885928968c\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 137,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove***************************************.whl",
+    "entropy": 4.52,
+    "line_text": "{file = \"cove***************************************.whl\", hash = \"sha256:2c854ce44e1ee31bda4e318af1dbcfc929026d12c5ed030095ad98197eeeaed0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 138,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.52,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:ce8c50520f57ec57aa21a63ea4f325c7b657386b3f02ccaedeccf9ebe27686e1\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 140,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************.whl",
+    "entropy": 4.35,
+    "line_text": "{file = \"cove******************************.whl\", hash = \"sha256:1bf25fbca0c8d121a3e92a2a0555c7e5bc981aee5c3fdaf4bb7809f410f696b9\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 141,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove***************************************.whl",
+    "entropy": 4.44,
+    "line_text": "{file = \"cove***************************************.whl\", hash = \"sha256:3b253094dbe1b431d3a4ac2f053b6d7ede2664ac559705a704f621742e034f1f\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 142,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove**************************************.whl",
+    "entropy": 4.41,
+    "line_text": "{file = \"cove**************************************.whl\", hash = \"sha256:77fbfc5720cceac9c200054b9fab50cb2a7d79660609200ab83f5db96162d20c\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 143,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************************************.whl",
+    "entropy": 4.62,
+    "line_text": "{file = \"cove*****************************************************************.whl\", hash = \"sha256:6679060424faa9c11808598504c3ab472de4531c571ab2befa32f4971835788e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 144,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove**********************************************************************************************.whl",
+    "entropy": 4.6,
+    "line_text": "{file = \"cove**********************************************************************************************.whl\", hash = \"sha256:4af154d617c875b52651dd8dd17a31270c495082f3d55f6128e7629658d63765\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 145,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************************************************************************************.whl",
+    "entropy": 4.56,
+    "line_text": "{file = \"cove******************************************************************************************************.whl\", hash = \"sha256:8640f1fde5e1b8e3439fe482cdc2b0bb6c329f4bb161927c28d2e8879c6029e",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 146,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************************.whl",
+    "entropy": 4.53,
+    "line_text": "{file = \"cove******************************************.whl\", hash = \"sha256:69b9f6f66c0af29642e73a520b6fed25ff9fd69a25975ebe6acb297234eda501\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 147,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove***************************************.whl",
+    "entropy": 4.58,
+    "line_text": "{file = \"cove***************************************.whl\", hash = \"sha256:0842571634f39016a6c03e9d4aba502be652a6e4455fadb73cd3a3a49173e38f\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 148,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove*****************************************.whl",
+    "entropy": 4.57,
+    "line_text": "{file = \"cove*****************************************.whl\", hash = \"sha256:a78ed23b08e8ab524551f52953a8a05d61c3a760781762aac49f8de6eede8c45\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 150,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "cove******************************.whl",
+    "entropy": 4.35,
+    "line_text": "{file = \"cove******************************.whl\", hash = \"sha256:0209a6369ccce576b43bb227dc8322d8ef9e323d089c6f3f26a597b09cb4d2aa\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 242,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy*************************************************************.whl",
+    "entropy": 4.43,
+    "line_text": "{file = \"mypy*************************************************************.whl\", hash = \"sha256:49c87c15aed320de9b438ae7b00c1ac91cd393c1b854c2ce538e2a72d55df150\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 247,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy*************************************************************.whl",
+    "entropy": 4.4,
+    "line_text": "{file = \"mypy*************************************************************.whl\", hash = \"sha256:2418488264eb41f69cc64a69a745fad4a8f86649af4b1041a4c64ee61fc61129\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 252,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy*************************************************************.whl",
+    "entropy": 4.43,
+    "line_text": "{file = \"mypy*************************************************************.whl\", hash = \"sha256:d4d5ddc13421ba3e2e082a6c2d74c2ddb3979c39b582dacd53dd5d9431237185\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 253,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy***************************************.whl",
+    "entropy": 4.32,
+    "line_text": "{file = \"mypy***************************************.whl\", hash = \"sha256:190da1ee69b427d7efa8aa0d5e5ccd67a4fb04038c380237a0d96829cb157913\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 257,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy***********************************************************.whl",
+    "entropy": 4.43,
+    "line_text": "{file = \"mypy***********************************************************.whl\", hash = \"sha256:81a10926e5473c5fc3da8abb04119a1f5811a236dc3a38d92015cb1e6ba4cb9e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 262,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "mypy***********************************************************.whl",
+    "entropy": 4.45,
+    "line_text": "{file = \"mypy***********************************************************.whl\", hash = \"sha256:61758fabd58ce4b0720ae1e2fea5cfd4431591d6d590b197775329264f86311d\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 300,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************.whl",
+    "entropy": 4.37,
+    "line_text": "{file = \"nump***************************************.whl\", hash = \"sha256:9ff0f4f29c51e2803569d7a51c2304de5554655a60c5d776e35b4a41413830d0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 301,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump**************************************.whl",
+    "entropy": 4.3,
+    "line_text": "{file = \"nump**************************************.whl\", hash = \"sha256:2e4ee3380d6de9c9ec04745830fd9e2eccb3e6cf790d39d7b98ffd19b0dd754a\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 302,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump*****************************************************************.whl",
+    "entropy": 4.42,
+    "line_text": "{file = \"nump*****************************************************************.whl\", hash = \"sha256:d209d8969599b27ad20994c8e41936ee0964e6da07478d6c35016bc386b66ad4\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 303,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************************************.whl",
+    "entropy": 4.38,
+    "line_text": "{file = \"nump***************************************************************.whl\", hash = \"sha256:ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 304,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump******************************************.whl",
+    "entropy": 4.36,
+    "line_text": "{file = \"nump******************************************.whl\", hash = \"sha256:62b8e4b1e28009ef2846b4c7852046736bab361f7aeadeb6a5b89ebec3c7055a\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 308,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"nump***************************************.whl\", hash = \"sha256:4c66707fabe114439db9068ee468c26bbdf909cac0fb58686a42a24de1760c71\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 310,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump*****************************************************************.whl",
+    "entropy": 4.37,
+    "line_text": "{file = \"nump*****************************************************************.whl\", hash = \"sha256:7ab55401287bfec946ced39700c053796e7cc0e3acbef09993a9ad2adba6ca6e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 311,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"nump***************************************************************.whl\", hash = \"sha256:666dbfb6ec68962c033a450943ded891bed2d54e6755e35e5835d63f4f6931d5\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 316,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************.whl",
+    "entropy": 4.37,
+    "line_text": "{file = \"nump***************************************.whl\", hash = \"sha256:b3ce300f3644fb06443ee2222c2201dd3a89ea6040541412b8fa189341847218\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 317,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump**************************************.whl",
+    "entropy": 4.3,
+    "line_text": "{file = \"nump**************************************.whl\", hash = \"sha256:03a8c78d01d9781b28a6989f6fa1bb2c4f2d51201cf99d3dd875df6fbd96b23b\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 318,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump*****************************************************************.whl",
+    "entropy": 4.39,
+    "line_text": "{file = \"nump*****************************************************************.whl\", hash = \"sha256:9fad7dcb1aac3c7f0584a5a8133e3a43eeb2fe127f47e3632d43d677c66c102b\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 319,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************************************.whl",
+    "entropy": 4.35,
+    "line_text": "{file = \"nump***************************************************************.whl\", hash = \"sha256:675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 320,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump******************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"nump******************************************.whl\", hash = \"sha256:ab47dbe5cc8210f55aa58e4805fe224dac469cde56b9f731a4c098b91917159a\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 324,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump*************************************.whl",
+    "entropy": 4.39,
+    "line_text": "{file = \"nump*************************************.whl\", hash = \"sha256:7349ab0fa0c429c82442a27a9673fc802ffdb7c7775fad780226cb234965e53c\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 325,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump************************************.whl",
+    "entropy": 4.4,
+    "line_text": "{file = \"nump************************************.whl\", hash = \"sha256:52b8b60467cd7dd1e9ed082188b4e6bb35aa5cdd01777621a1658910745b90be\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 326,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************************************.whl",
+    "entropy": 4.46,
+    "line_text": "{file = \"nump***************************************************************.whl\", hash = \"sha256:d5241e0a80d808d70546c697135da2c613f30e28251ff8307eb72ba696945764\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 327,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump*************************************************************.whl",
+    "entropy": 4.43,
+    "line_text": "{file = \"nump*************************************************************.whl\", hash = \"sha256:f870204a840a60da0b12273ef34f7051e98c3b5961b61b0c2c1be6dfd64fbcd3\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 328,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump****************************************.whl",
+    "entropy": 4.39,
+    "line_text": "{file = \"nump****************************************.whl\", hash = \"sha256:679b0076f67ecc0138fd2ede3a8fd196dddc2ad3254069bcb9faf9a79b1cebcd\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 329,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump***************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"nump***************************************.whl\", hash = \"sha256:47711010ad8555514b434df65f7d7b076bb8261df1ca9bb78f53d3b2db02e95c\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 332,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump********************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"nump********************************************.whl\", hash = \"sha256:afedb719a9dcfc7eaf2287b839d8198e06dcd4cb5d276a3df279231138e83d30\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 333,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "nump********************************************************************.whl",
+    "entropy": 4.34,
+    "line_text": "{file = \"nump********************************************************************.whl\", hash = \"sha256:95a7476c59002f2f6c590b9b7b998306fba6a5aa646b1e22ddfeaf8f78c3a29c\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 360,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand***************************************.whl",
+    "entropy": 4.31,
+    "line_text": "{file = \"pand***************************************.whl\", hash = \"sha256:e4c7c9f27a4185304c7caf96dc7d91bc60bc162221152de697c98eb0b2648dd8\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 362,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*****************************************************************.whl",
+    "entropy": 4.46,
+    "line_text": "{file = \"pand*****************************************************************.whl\", hash = \"sha256:ce0c6f76a0f1ba361551f3e6dceaff06bde7514a374aa43e33b588ec10420183\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 363,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand***************************************************************.whl",
+    "entropy": 4.48,
+    "line_text": "{file = \"pand***************************************************************.whl\", hash = \"sha256:ba619e410a21d8c387a1ea6e8a0e49bb42216474436245718d7f2e88a2f8d7c0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 368,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*****************************************************************.whl",
+    "entropy": 4.44,
+    "line_text": "{file = \"pand*****************************************************************.whl\", hash = \"sha256:b9cb1e14fdb546396b7e1b923ffaeeac24e4cedd14266c3497216dd4448e4f2d\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 369,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand***************************************************************.whl",
+    "entropy": 4.45,
+    "line_text": "{file = \"pand***************************************************************.whl\", hash = \"sha256:d9cd88488cceb7635aebb84809d087468eb33551097d600c6dad13602029c2df\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 372,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*************************************.whl",
+    "entropy": 4.32,
+    "line_text": "{file = \"pand*************************************.whl\", hash = \"sha256:9e4da0d45e7f34c069fe4d522359df7d23badf83abc1d1cef398895822d11061\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 373,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"pand************************************.whl\", hash = \"sha256:32fca2ee1b0d93dd71d979726b12b61faa06aeb93cf77468776287f41ff8fdc5\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 374,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand***************************************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"pand***************************************************************.whl\", hash = \"sha256:258d3624b3ae734490e4d63c430256e716f488c4fcb7c8e9bde2d3aa46c29089\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 375,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*************************************************************.whl",
+    "entropy": 4.47,
+    "line_text": "{file = \"pand*************************************************************.whl\", hash = \"sha256:9eae3dc34fa1aa7772dd3fc60270d13ced7346fcbcfee017d3132ec625e23bb0\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 378,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*************************************.whl",
+    "entropy": 4.32,
+    "line_text": "{file = \"pand*************************************.whl\", hash = \"sha256:5247fb1ba347c1261cbbf0fcfba4a3121fbb4029d95d9ef4dc45406620b25c8b\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 379,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand************************************.whl",
+    "entropy": 4.33,
+    "line_text": "{file = \"pand************************************.whl\", hash = \"sha256:81af086f4543c9d8bb128328b5d32e9986e0c84d3ee673a2ac6fb57fd14f755e\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 380,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand***************************************************************.whl",
+    "entropy": 4.51,
+    "line_text": "{file = \"pand***************************************************************.whl\", hash = \"sha256:1994c789bf12a7c5098277fb43836ce090f1073858c10f9220998ac74f37c69b\"},",
+    "source": "baseline"
+  },
+  {
+    "file": "EntilZha-PyFunctional-78bc7c2/poetry.lock",
+    "line": 381,
+    "rule_id": "high_entropy_candidate",
+    "description": "High-entropy value assigned to 'file'",
+    "matched_value_redacted": "pand*************************************************************.whl",
+    "entropy": 4.53,
+    "line_text": "{file = \"pand*************************************************************.whl\", hash = \"sha256:5ec591c48e29226bcbb316e0c1e9423622bc7a4eaf1ef7c3c9fa1a3981f89641\"},",
+    "source": "baseline"
+  }
+]
